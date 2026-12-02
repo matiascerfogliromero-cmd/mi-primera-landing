@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Andino — Café de altura</title>
+  <meta name="description" content="Café Andino: café de especialidad cultivado en la cordillera de los Andes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --crema: #faf6f0;
+      --cafe: #3b2418;
+      --cafe-suave: #6b4a3a;
+      --terracota: #c8643b;
+      --terracota-oscuro: #a94f2b;
+      --verde: #5f7a4f;
+      --blanco: #ffffff;
+      --sombra: 0 10px 30px rgba(59, 36, 24, 0.10);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      background: var(--crema);
+      color: var(--cafe);
+      line-height: 1.6;
+    }
+
+    .contenedor {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Encabezado */
+    header {
+      padding: 20px 0;
+    }
+    .logo {
+      font-family: "Fraunces", serif;
+      font-weight: 700;
+      font-size: 1.3rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Portada */
+    .portada {
+      text-align: center;
+      padding: 60px 0 80px;
+    }
+    .etiqueta {
+      display: inline-block;
+      background: rgba(95, 122, 79, 0.12);
+      color: var(--verde);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: "Fraunces", serif;
+      font-size: clamp(2.4rem, 8vw, 4.5rem);
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+    h1 span { color: var(--terracota); }
+    .frase {
+      font-size: clamp(1.05rem, 3vw, 1.25rem);
+      color: var(--cafe-suave);
+      max-width: 560px;
+      margin: 0 auto 36px;
+    }
+
+    .boton {
+      display: inline-block;
+      background: var(--terracota);
+      color: var(--blanco);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      padding: 16px 34px;
+      border-radius: 999px;
+      box-shadow: 0 8px 20px rgba(200, 100, 59, 0.35);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .boton:hover { background: var(--terracota-oscuro); transform: translateY(-2px); }
+    .boton:focus-visible { outline: 3px solid var(--cafe); outline-offset: 3px; }
+
+    /* Beneficios */
+    .beneficios {
+      padding: 40px 0 80px;
+    }
+    .beneficios h2 {
+      font-family: "Fraunces", serif;
+      text-align: center;
+      font-size: clamp(1.7rem, 5vw, 2.4rem);
+      margin-bottom: 40px;
+    }
+    .grilla {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .tarjeta {
+      background: var(--blanco);
+      border-radius: 20px;
+      padding: 30px 26px;
+      box-shadow: var(--sombra);
+    }
+    .icono {
+      font-size: 2rem;
+      width: 60px;
+      height: 60px;
+      display: grid;
+      place-items: center;
+      background: var(--crema);
+      border-radius: 16px;
+      margin-bottom: 18px;
+    }
+    .tarjeta h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+    .tarjeta p { color: var(--cafe-suave); }
+
+    /* Contacto */
+    .contacto {
+      background: var(--cafe);
+      color: var(--crema);
+      text-align: center;
+      padding: 70px 20px;
+      border-radius: 28px;
+      margin-bottom: 40px;
+    }
+    .contacto h2 {
+      font-family: "Fraunces", serif;
+      font-size: clamp(1.7rem, 5vw, 2.4rem);
+      margin-bottom: 12px;
+    }
+    .contacto p {
+      opacity: 0.85;
+      margin-bottom: 30px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--cafe-suave);
+      font-size: 0.9rem;
+      padding: 0 0 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="contenedor">
+      <div class="logo">☕ Café Andino</div>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <section class="portada">
+      <span class="etiqueta">Cultivado a 2.000 metros de altura</span>
+      <h1>El sabor de los <span>Andes</span> en tu taza</h1>
+      <p class="frase">
+        Café de especialidad tostado en pequeños lotes, directo desde
+        productores de la cordillera hasta tu mesa.
+      </p>
+      <a href="#contacto" class="boton">Contáctanos</a>
+    </section>
+
+    <section class="beneficios">
+      <h2>¿Por qué Café Andino?</h2>
+      <div class="grilla">
+        <article class="tarjeta">
+          <div class="icono">⛰️</div>
+          <h3>Origen de altura</h3>
+          <p>Granos cultivados en las laderas andinas, donde el clima frío desarrolla un sabor más dulce e intenso.</p>
+        </article>
+        <article class="tarjeta">
+          <div class="icono">🔥</div>
+          <h3>Tostado fresco</h3>
+          <p>Tostamos cada semana en pequeños lotes para que recibas tu café en su mejor momento.</p>
+        </article>
+        <article class="tarjeta">
+          <div class="icono">🤝</div>
+          <h3>Comercio justo</h3>
+          <p>Trabajamos directamente con familias productoras y les pagamos un precio justo por su trabajo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <h2>¿Listo para probarlo?</h2>
+      <p>Escríbenos y te contamos cómo recibir Café Andino en tu casa.</p>
+      <a href="mailto:hola@cafeandino.example?subject=Quiero%20probar%20Caf%C3%A9%20Andino" class="boton">Escríbenos</a>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Café Andino · Producto ficticio de ejemplo
+  </footer>
+
+</body>
+</html>
