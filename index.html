@@ -130,6 +130,62 @@
     }
     .tarjeta p { color: var(--cafe-suave); }
 
+    /* Testimonios */
+    .testimonios {
+      padding: 0 0 80px;
+    }
+    .testimonios h2 {
+      font-family: "Fraunces", serif;
+      text-align: center;
+      font-size: clamp(1.7rem, 5vw, 2.4rem);
+      margin-bottom: 40px;
+    }
+    .testimonio {
+      background: var(--blanco);
+      border-radius: 20px;
+      padding: 30px 26px;
+      box-shadow: var(--sombra);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .testimonio blockquote {
+      font-family: "Fraunces", serif;
+      font-size: 1.15rem;
+      line-height: 1.5;
+      position: relative;
+      padding-top: 28px;
+    }
+    .testimonio blockquote::before {
+      content: "“";
+      position: absolute;
+      top: -14px;
+      left: -4px;
+      font-size: 4rem;
+      line-height: 1;
+      color: var(--terracota);
+    }
+    .persona {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-weight: 600;
+      color: var(--blanco);
+      background: var(--verde);
+      flex-shrink: 0;
+    }
+    .avatar.terracota { background: var(--terracota); }
+    .persona strong { display: block; }
+    .persona span { color: var(--cafe-suave); font-size: 0.9rem; }
+
     /* Contacto */
     .contacto {
       background: var(--cafe);
@@ -195,6 +251,36 @@
           <h3>Comercio justo</h3>
           <p>Trabajamos directamente con familias productoras y les pagamos un precio justo por su trabajo.</p>
         </article>
+      </div>
+    </section>
+
+    <section class="testimonios">
+      <h2>Lo que dicen nuestros clientes</h2>
+      <div class="grilla">
+        <figure class="testimonio">
+          <blockquote>
+            Desde que probé Café Andino no volví al café de supermercado. Se nota lo fresco del tostado en cada taza.
+          </blockquote>
+          <figcaption class="persona">
+            <div class="avatar" aria-hidden="true">VR</div>
+            <div>
+              <strong>Valentina Rojas</strong>
+              <span>Santiago</span>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="testimonio">
+          <blockquote>
+            Me encanta saber de dónde viene mi café y que los productores reciben un pago justo. Además, ¡es delicioso!
+          </blockquote>
+          <figcaption class="persona">
+            <div class="avatar terracota" aria-hidden="true">JM</div>
+            <div>
+              <strong>Joaquín Muñoz</strong>
+              <span>Valparaíso</span>
+            </div>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
